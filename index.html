@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glam Beauty – Glow Every Day, The Glam Way ✨</title>
+  <meta name="description" content="Glam Beauty offers affordable, cruelty-free everyday makeup for young women. Lip gloss, lipstick, blush, mascara, foundation & highlighter – all under $18!" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ====== NAVBAR ====== -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="nav-logo">💖 Glam Beauty</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#products">Products</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#offers">Offers</a></li>
+        <li><a href="#newsletter">Join Us</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ====== HERO ====== -->
+  <section class="hero" id="hero">
+    <div class="hero-shape hero-shape--1"></div>
+    <div class="hero-shape hero-shape--2"></div>
+    <div class="hero-shape hero-shape--3"></div>
+    <canvas class="hero-canvas" id="sparkleCanvas"></canvas>
+
+    <div class="hero-content">
+      <span class="hero-badge">🌸 #1 Loved by Students</span>
+      <h1>Glam Beauty</h1>
+      <p class="tagline">Glow Every Day, The Glam Way ✨</p>
+      <div class="hero-buttons">
+        <a href="#products" class="btn btn-primary" data-ripple>Shop Now 🛍️</a>
+        <a href="#products" class="btn btn-secondary" data-ripple>Explore Collection 💄</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== PRODUCTS ====== -->
+  <section class="products" id="products">
+    <div class="container">
+      <h2 class="section-title reveal">Our Bestsellers 💄</h2>
+      <p class="section-subtitle reveal">Affordable glam for every day – because you deserve to shine! ✨</p>
+
+      <div class="products-grid">
+
+        <!-- Lip Gloss -->
+        <div class="product-card reveal">
+          <div class="card-img-wrapper">
+            <span class="card-badge">Bestseller 🔥</span>
+            <img src="images/lip-gloss.png" alt="Glam Beauty Lip Gloss" class="card-img" />
+          </div>
+          <div class="card-body">
+            <h3>Glossy Dream Lip Gloss</h3>
+            <p class="card-desc">Soft, glossy, and totally kiss-proof 💋 Perfect for school, brunch, or cute selfie days!</p>
+            <div class="card-footer">
+              <span class="card-price">$8.99</span>
+              <button class="btn-cart" data-ripple>Add to Cart 🛒</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Matte Lipstick -->
+        <div class="product-card reveal">
+          <div class="card-img-wrapper">
+            <span class="card-badge">Trending 💫</span>
+            <img src="images/matte-lipstick.png" alt="Glam Beauty Matte Lipstick" class="card-img" />
+          </div>
+          <div class="card-body">
+            <h3>Velvet Matte Lipstick</h3>
+            <p class="card-desc">Bold, long-lasting, and oh-so-smooth 💄 One swipe and you're ready to slay!</p>
+            <div class="card-footer">
+              <span class="card-price">$11.99</span>
+              <button class="btn-cart" data-ripple>Add to Cart 🛒</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Blush -->
+        <div class="product-card reveal">
+          <div class="card-img-wrapper">
+            <span class="card-badge">Fan Fave 💕</span>
+            <img src="images/blush.png" alt="Glam Beauty Blush" class="card-img" />
+          </div>
+          <div class="card-body">
+            <h3>Peachy Glow Blush</h3>
+            <p class="card-desc">That natural "just pinched" flush 🍑 Buildable color that looks cute on everyone!</p>
+            <div class="card-footer">
+              <span class="card-price">$9.99</span>
+              <button class="btn-cart" data-ripple>Add to Cart 🛒</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mascara -->
+        <div class="product-card reveal">
+          <div class="card-img-wrapper">
+            <span class="card-badge">Must Have ⭐</span>
+            <img src="images/mascara.png" alt="Glam Beauty Mascara" class="card-img" />
+          </div>
+          <div class="card-body">
+            <h3>Lash Boss Mascara</h3>
+            <p class="card-desc">Volume, length, and zero clumps 👁️ Your lashes called — they want this mascara!</p>
+            <div class="card-footer">
+              <span class="card-price">$10.99</span>
+              <button class="btn-cart" data-ripple>Add to Cart 🛒</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cushion Foundation -->
+        <div class="product-card reveal">
+          <div class="card-img-wrapper">
+            <span class="card-badge">New ✨</span>
+            <img src="images/cushion-foundation.png" alt="Glam Beauty Cushion Foundation" class="card-img" />
+          </div>
+          <div class="card-body">
+            <h3>Dewy Skin Cushion</h3>
+            <p class="card-desc">Lightweight, dewy, and flawless 🌟 K-beauty vibes in one tap — glass skin unlocked!</p>
+            <div class="card-footer">
+              <span class="card-price">$15.99</span>
+              <button class="btn-cart" data-ripple>Add to Cart 🛒</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Highlighter -->
+        <div class="product-card reveal">
+          <div class="card-img-wrapper">
+            <span class="card-badge">Glow Up 🌙</span>
+            <img src="images/highlighter.png" alt="Glam Beauty Highlighter" class="card-img" />
+          </div>
+          <div class="card-body">
+            <h3>Starlight Highlighter</h3>
+            <p class="card-desc">Shimmer that catches the light like magic ✨ Blind them with your glow, bestie!</p>
+            <div class="card-footer">
+              <span class="card-price">$12.99</span>
+              <button class="btn-cart" data-ripple>Add to Cart 🛒</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== ABOUT ====== -->
+  <section class="about" id="about">
+    <div class="container about-wrapper reveal">
+      <div class="about-text">
+        <h2>About Glam Beauty 🌸</h2>
+        <p>
+          We believe every girl deserves to feel confident, beautiful, and totally herself — without breaking the bank 💖
+          Glam Beauty was created for students, young women, and anyone who loves affordable everyday glam.
+        </p>
+        <p>
+          All our products are cruelty-free 🐰, skin-friendly, and designed to make your daily routine feel like a self-love ritual.
+          Because makeup isn't about covering up — it's about showing up as your most radiant self ✨
+        </p>
+        <div class="about-features">
+          <div class="about-feature">
+            <div class="feature-icon">💰</div>
+            <h4>Affordable</h4>
+            <p>Student-friendly prices</p>
+          </div>
+          <div class="about-feature">
+            <div class="feature-icon">🐰</div>
+            <h4>Cruelty-Free</h4>
+            <p>Never tested on animals</p>
+          </div>
+          <div class="about-feature">
+            <div class="feature-icon">🌿</div>
+            <h4>Skin-Friendly</h4>
+            <p>Gentle on all skin types</p>
+          </div>
+          <div class="about-feature">
+            <div class="feature-icon">💕</div>
+            <h4>Self-Love</h4>
+            <p>Confidence in every swipe</p>
+          </div>
+        </div>
+      </div>
+      <div class="about-visual">
+        <div class="about-blob">
+          <span class="blob-emoji">💄</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== OFFERS ====== -->
+  <section class="offers" id="offers">
+    <div class="container">
+      <h2 class="section-title reveal">Special Offers 🎀</h2>
+      <p class="section-subtitle reveal">Because you deserve a little extra sparkle ✨</p>
+
+      <div class="offers-grid">
+
+        <div class="offer-card reveal">
+          <span class="offer-sparkle">✨</span>
+          <span class="offer-sparkle">💫</span>
+          <span class="offer-sparkle">⭐</span>
+          <div class="offer-icon">🎓</div>
+          <h3>Student Discount</h3>
+          <p>Show your student ID and get an exclusive discount on your entire order. Glow on a budget, bestie! 📚</p>
+          <span class="offer-badge">10% OFF</span>
+        </div>
+
+        <div class="offer-card reveal">
+          <span class="offer-sparkle">💖</span>
+          <span class="offer-sparkle">✨</span>
+          <span class="offer-sparkle">🌟</span>
+          <div class="offer-icon">💋</div>
+          <h3>Lip Product Bundle</h3>
+          <p>Stock up on your fave lip glosses, lipsticks, and liners. More lips, more love! 💄</p>
+          <span class="offer-badge">Buy 2 Get 1 FREE</span>
+        </div>
+
+        <div class="offer-card reveal">
+          <span class="offer-sparkle">🌸</span>
+          <span class="offer-sparkle">💕</span>
+          <span class="offer-sparkle">✨</span>
+          <div class="offer-icon">📦</div>
+          <h3>Free Shipping</h3>
+          <p>Orders over $25 ship free! Treat yourself to a full glam haul — delivered to your door 🚀</p>
+          <span class="offer-badge">$25+ Orders</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== NEWSLETTER ====== -->
+  <section class="newsletter" id="newsletter">
+    <div class="container">
+      <div class="newsletter-card reveal">
+        <div class="nl-icon">💌</div>
+        <h2>Join the Glam Club</h2>
+        <p>Get early access to sales, new drops, beauty tips & exclusive deals — straight to your inbox! ✨</p>
+        <form class="nl-form" id="nlForm">
+          <input type="email" placeholder="Enter your email, gorgeous 💕" required id="nlEmail" />
+          <button type="submit" class="btn btn-primary" data-ripple>Join the Glam Club ✨</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-col">
+          <h4>💖 Glam Beauty</h4>
+          <p>Affordable everyday glam for confident, beautiful you. Designed with love for students and young women everywhere.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#offers">Special Offers</a></li>
+            <li><a href="#newsletter">Newsletter</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p>📧 hello@glambeauty.com</p>
+          <p>📍 Los Angeles, CA</p>
+          <p>📞 (555) 123-GLAM</p>
+        </div>
+        <div class="footer-col">
+          <h4>Follow Us</h4>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram">📸</a>
+            <a href="#" class="social-link" aria-label="TikTok">🎵</a>
+            <a href="#" class="social-link" aria-label="Pinterest">📌</a>
+            <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 <span>Glam Beauty</span> — Made with 💖 for girlies everywhere</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
